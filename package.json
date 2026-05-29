@@ -1,0 +1,28 @@
+{
+  "name": "fluent-agent-skills",
+  "version": "0.1.0",
+  "description": "Cross-agent skill pack for building, reviewing, debugging, and deploying Fluent blended-execution applications.",
+  "type": "module",
+  "bin": {
+    "fluent-agent-skills": "./bin/fluent-agent-skills.js"
+  },
+  "scripts": {
+    "doctor": "node bin/fluent-agent-skills.js doctor",
+    "list": "node bin/fluent-agent-skills.js list",
+    "test": "node --test tests/*.test.js"
+  },
+  "keywords": [
+    "fluent",
+    "gblend",
+    "fluentbase",
+    "coding-agents",
+    "skills",
+    "wasm",
+    "solidity"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
+

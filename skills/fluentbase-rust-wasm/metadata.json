@@ -1,0 +1,7 @@
+{
+  "name": "fluentbase-rust-wasm",
+  "description": "Write and review Fluentbase Rust/Wasm contracts for Fluent.",
+  "triggers": ["Fluentbase", "Rust contract", "Wasm contract", "rWasm"],
+  "references": ["shared/references/fluentbase.md", "shared/review-modules/rust-wasm-review.md"]
+}
+

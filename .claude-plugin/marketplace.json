@@ -1,0 +1,16 @@
+{
+  "name": "fluent-agent-skills",
+  "displayName": "Fluent Agent Skills",
+  "description": "Portable skills for Fluent blended execution: gblend, Fluentbase Rust/Wasm, Solidity interop, deployment, security review, RPC/indexer work, and debugging.",
+  "repository": "https://github.com/Pelz01/fluent-agent-skills",
+  "license": "MIT",
+  "tags": [
+    "fluent",
+    "gblend",
+    "fluentbase",
+    "solidity",
+    "wasm",
+    "agent-skills",
+    "security"
+  ]
+}

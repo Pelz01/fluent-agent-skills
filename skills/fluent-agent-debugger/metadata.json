@@ -1,0 +1,7 @@
+{
+  "name": "fluent-agent-debugger",
+  "description": "Debug failed Fluent builds, tests, deployments, and verification workflows.",
+  "triggers": ["debug Fluent", "gblend failed", "Fluent error", "verification failed"],
+  "references": ["shared/references/gblend.md", "shared/scripts/README.md"]
+}
+

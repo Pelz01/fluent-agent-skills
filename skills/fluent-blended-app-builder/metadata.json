@@ -1,0 +1,7 @@
+{
+  "name": "fluent-blended-app-builder",
+  "description": "Build Fluent blended apps that combine Solidity and Fluentbase Rust/Wasm contracts.",
+  "triggers": ["blended app", "Solidity calls Wasm", "Fluent app", "gblend project"],
+  "references": ["shared/references/fluent-overview.md", "shared/references/gblend.md", "shared/references/fluentbase.md"]
+}
+

@@ -1,0 +1,7 @@
+{
+  "name": "fluent-threat-modeler",
+  "description": "Create Fluent-specific threat models and risk registers for blended apps.",
+  "triggers": ["threat model", "risk register", "pre-audit", "security design"],
+  "references": ["shared/templates/threat-model/README.md", "shared/review-modules/severity-rubric.md", "shared/references/security-invariants.md"]
+}
+

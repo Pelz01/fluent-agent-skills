@@ -1,0 +1,6 @@
+{
+  "name": "fluent-gblend-workflow",
+  "description": "Use gblend correctly for Fluent build, test, deploy, and verification workflows.",
+  "triggers": ["gblend", "verify wasm", "Fluent build", "Fluent test"],
+  "references": ["shared/references/gblend.md", "shared/references/networks.md", "shared/references/deployment-verification.md"]
+}

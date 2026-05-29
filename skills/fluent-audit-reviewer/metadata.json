@@ -1,0 +1,7 @@
+{
+  "name": "fluent-audit-reviewer",
+  "description": "Audit Fluent projects for blended-execution, deployment, RPC, and security risks.",
+  "triggers": ["review Fluent", "audit Fluent", "security review", "Fluent bug"],
+  "references": ["shared/review-modules/blended-app-review.md", "shared/references/security-invariants.md"]
+}
+

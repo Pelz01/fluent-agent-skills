@@ -1,0 +1,6 @@
+{
+  "name": "fluent-deployment-verifier",
+  "description": "Prepare Fluent deployment, verification, and post-deploy smoke-test workflows.",
+  "triggers": ["deploy Fluent", "verify Fluent", "Blockscout", "Fluentscan"],
+  "references": ["shared/references/deployment-verification.md", "shared/references/networks.md", "shared/review-modules/deployment-review.md"]
+}

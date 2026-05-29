@@ -1,0 +1,20 @@
+{
+  "name": "fluent-agent-skills",
+  "version": "0.1.0",
+  "description": "Agent skills for building, reviewing, debugging, and deploying Fluent blended-execution applications.",
+  "author": "Fluent Agent Skills contributors",
+  "license": "MIT",
+  "skills": [
+    "skills/fluent-blended-app-builder/SKILL.md",
+    "skills/fluent-gblend-workflow/SKILL.md",
+    "skills/fluentbase-rust-wasm/SKILL.md",
+    "skills/fluent-audit-reviewer/SKILL.md",
+    "skills/fluent-migration-assistant/SKILL.md",
+    "skills/fluent-rpc-indexer/SKILL.md",
+    "skills/fluent-deployment-verifier/SKILL.md",
+    "skills/fluent-agent-debugger/SKILL.md",
+    "skills/fluent-threat-modeler/SKILL.md",
+    "skills/fluent-protocol-reviewer/SKILL.md"
+  ]
+}
+

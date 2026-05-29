@@ -1,0 +1,47 @@
+{
+  "lastChecked": "2026-05-29",
+  "positioning": "Fluent is a blended-execution blockchain ecosystem focused on EVM/Wasm-style multi-runtime application development.",
+  "publicLeadership": [
+    {
+      "name": "Dino",
+      "role": "co-founder and CEO",
+      "identityNote": "pseudonymous public identity",
+      "source": "https://www.theblock.co/post/341744/fluent-labs-raises-8-million-usd-polychain-capital-blended-execution-network"
+    },
+    {
+      "name": "Dmitry Savonin",
+      "role": "co-founder and CTO",
+      "identityNote": "public ecosystem profile",
+      "source": "https://www.0xbeacon.com/companies/fluent"
+    }
+  ],
+  "funding": [
+    {
+      "date": "2025-02",
+      "amount": "$8 million seed and seed-extension funding",
+      "leadInvestors": ["Polychain Capital"],
+      "source": "https://www.theblock.co/post/341744/fluent-labs-raises-8-million-usd-polychain-capital-blended-execution-network",
+      "note": "Public reporting; verify before publication."
+    },
+    {
+      "date": "2026-04",
+      "amount": "$11.2 million total raised reported to date",
+      "leadInvestors": [],
+      "source": "https://www.theblock.co/post/398756/fluent-launches-ethereum-layer-2-mainnet-and-blend-token-with-50-million-day-one-liquidity",
+      "note": "Public reporting around mainnet and BLEND launch; verify before publication."
+    }
+  ],
+  "officialChannels": {
+    "website": "https://fluent.xyz/",
+    "docs": "https://docs.fluent.xyz/",
+    "github": "https://github.com/fluentlabs-xyz",
+    "x": "https://x.com/fluentxyz",
+    "discord": "https://discord.gg/fluentxyz"
+  },
+  "agentRules": [
+    "Browse and cite current sources for founder/team questions.",
+    "Do not invent real identities behind pseudonymous public figures.",
+    "Do not claim a complete founder or team list unless verified from current official or primary sources.",
+    "Avoid confusing Fluent Labs with unrelated companies named Fluent."
+  ]
+}

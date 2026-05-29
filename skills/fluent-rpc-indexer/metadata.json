@@ -1,0 +1,6 @@
+{
+  "name": "fluent-rpc-indexer",
+  "description": "Build Fluent-aware indexers and RPC tools that respect raw vs compatibility views.",
+  "triggers": ["Fluent RPC", "indexer", "raw RPC", "eth_getRawCode"],
+  "references": ["shared/references/rpc-compatibility.md", "shared/references/networks.md", "shared/review-modules/rpc-indexer-review.md"]
+}

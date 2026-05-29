@@ -1,0 +1,44 @@
+{
+  "lastChecked": "2026-05-29",
+  "officialSource": "https://docs.fluent.xyz/connect-to-fluent/",
+  "providerSources": [
+    "https://www.quicknode.com/docs/platform/supported-chains-node-types",
+    "https://www.quicknode.com/docs/fluent"
+  ],
+  "networks": [
+    {
+      "key": "fluent_mainnet",
+      "name": "Fluent Mainnet",
+      "rpcUrl": "https://rpc.fluent.xyz/",
+      "wsRpcUrl": null,
+      "chainId": 25363,
+      "symbol": "ETH",
+      "explorer": "https://fluentscan.xyz/",
+      "faucet": null,
+      "portal": "https://portal.fluent.xyz/",
+      "stability": "public mainnet"
+    },
+    {
+      "key": "fluent_testnet",
+      "name": "Fluent Testnet",
+      "rpcUrl": "https://rpc.testnet.fluent.xyz/",
+      "wsRpcUrl": "wss://rpc.testnet.fluent.xyz/ws",
+      "chainId": 20994,
+      "symbol": "ETH",
+      "explorer": "https://testnet.fluentscan.xyz/",
+      "faucet": "https://testnet.fluent.xyz/dev-portal",
+      "stability": "public testnet"
+    },
+    {
+      "key": "fluent_devnet",
+      "name": "Fluent Developer Preview",
+      "rpcUrl": "https://rpc.devnet.fluent.xyz/",
+      "wsRpcUrl": "wss://rpc.dev.gblend.xyz/ws",
+      "chainId": 20993,
+      "symbol": "ETH",
+      "explorer": "https://devnet.fluentscan.xyz/",
+      "faucet": "https://testnet.fluent.xyz/dev-portal",
+      "stability": "experimental devnet; may reset"
+    }
+  ]
+}

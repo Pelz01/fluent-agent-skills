@@ -1,0 +1,9 @@
+---
+description: Fluent Agent Skills repository guidance
+globs:
+  - "**/*"
+alwaysApply: true
+---
+
+Use the focused skill under `skills/` for Fluent-related work. Keep guidance original, agent-oriented, and linked to official Fluent sources. Run `npm test` after modifying skill manifests, templates, or scripts.
+

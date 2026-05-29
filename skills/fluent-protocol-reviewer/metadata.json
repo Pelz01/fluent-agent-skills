@@ -1,0 +1,7 @@
+{
+  "name": "fluent-protocol-reviewer",
+  "description": "Review protocol-adjacent Fluent code, runtime boundaries, RPC semantics, and consensus-sensitive assumptions.",
+  "triggers": ["protocol review", "runtime routing", "precompile", "rWasm", "gas fuel", "raw RPC"],
+  "references": ["shared/review-modules/protocol-sensitive-review.md", "shared/review-modules/severity-rubric.md", "shared/references/security-invariants.md"]
+}
+

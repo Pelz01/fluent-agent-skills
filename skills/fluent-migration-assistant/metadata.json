@@ -1,0 +1,7 @@
+{
+  "name": "fluent-migration-assistant",
+  "description": "Migrate Foundry, Hardhat, or Solidity projects toward Fluent-ready workflows.",
+  "triggers": ["migrate to Fluent", "Foundry to Fluent", "deploy on Fluent"],
+  "references": ["shared/references/gblend.md", "shared/references/rpc-compatibility.md"]
+}
+
